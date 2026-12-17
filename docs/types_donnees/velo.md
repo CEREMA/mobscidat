@@ -48,9 +48,10 @@ Les collectivités publient également les données les concernant :
 ### stationnements sécurisés en gare
 
 *   Données Gares et Connexion :  [https://ressources.data.sncf.com/explore/dataset/stationnement-securise-velo-en-gare-au-30-06-24/information/](https://ressources.data.sncf.com/explore/dataset/stationnement-securise-velo-en-gare-au-30-06-24/information/)
-*   Observatoire de Vélo & territoires :
-    [https://www.velo-territoires.org/observatoires/donnees-velo/stationnement-velo-en-gare/](https://www.velo-territoires.org/observatoires/donnees-velo/stationnement-velo-en-gare/) les données proviennent de SNCF Gares & Connexions, et sont corrigées en partie par les Dreals et régions
+*   [Tableau de bord du Réseau vélo et marche sur le stationnement sécurisé en gare](https://reseau-velo-marche.org/observatoires/stationnement/stationnement-securise-en-gare/). Les données proviennent de SNCF Gares & Connexions et sont vérifiées auprès des régions et des DREAL.
 *   Il manque les données de stationnement vélo dans les parkings en ouvrage ?
+
+Avant de joindre le relevé brut SNCF à un référentiel de gares, vérifier si le code gare est unique. Le CSV des relevés de juin et décembre 2024 contient 2 928 lignes pour 2 923 codes distincts. Pour Avignon TGV (`AVV`), la ligne LOM indique 320 places en décembre et un objectif de 200, tandis que la ligne hors LOM indique 0 place et aucun objectif chiffré. Conserver les deux lignes et leur statut avant d’appliquer une règle d’agrégation. L’[exemple reproductible sur le relevé de 2024](https://spreadsheettoapp.ai/case-studies/sncf-station-bike-parking#verifier-les-codes) permet de filtrer `AVV`, d’exporter les deux lignes et de les retrouver dans le CSV source.
 
 ## Itinéraires
 
